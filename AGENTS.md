@@ -1,6 +1,6 @@
 # Tenant Ledger handoff
 
-Work from /Users/macbook/Go/tenant_ladger. The user will handle staging and commits. Do not commit or publish.
+Work from /Users/macbook/Go/tenant_ledger. The user will handle staging and commits. Do not commit or publish.
 The initial bootstrap commit is d4732cc. The challenge requires incremental commits within 60 minutes of the first.
 Inspect git status including untracked files and git log before resuming. Keep secrets, .tools, .venv and databases out of Git.
 
